@@ -1,0 +1,19 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Java / Spring Boot
+**/target/
+**/application-local.properties
+**/application-local.yml
+
+# React / Node
+**/node_modules/
+**/dist/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
